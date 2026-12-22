@@ -1,7 +1,7 @@
-package com.back.boundedContext.post.entity;
+package com.back.boundedContext.post.domain;
 
 
-import com.back.boundedContext.member.entity.Member;
+import com.back.boundedContext.member.domain.Member;
 import com.back.global.jpa.entity.BaseIdAndTime;
 import com.back.shared.post.dto.PostCommentDto;
 import com.back.shared.post.event.PostCommentCreatedEvent;
@@ -30,6 +30,7 @@ public class Post extends BaseIdAndTime {
     private String content;
     @OneToMany(mappedBy = "post", cascade = {PERSIST, REMOVE}, orphanRemoval = true)
     private List<PostComment> comments = new ArrayList<>();
+
 
     public Post(Member author, String title, String content) {
         this.author = author;
