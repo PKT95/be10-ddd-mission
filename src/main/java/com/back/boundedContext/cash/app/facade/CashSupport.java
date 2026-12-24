@@ -1,4 +1,4 @@
-package com.back.boundedContext.cash.app.support;
+package com.back.boundedContext.cash.app.facade;
 
 import com.back.boundedContext.cash.domain.CashMember;
 import com.back.boundedContext.cash.domain.Wallet;

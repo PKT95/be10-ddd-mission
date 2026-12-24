@@ -1,18 +1,9 @@
 package com.back.boundedContext.cash.app.facade;
 
-import com.back.boundedContext.cash.app.support.CashSupport;
 import com.back.boundedContext.cash.app.useCase.CashCreateWalletUseCase;
 import com.back.boundedContext.cash.app.useCase.CashSyncMemberUseCase;
 import com.back.boundedContext.cash.domain.CashMember;
 import com.back.boundedContext.cash.domain.Wallet;
-import com.back.boundedContext.cash.out.CashMemberRepository;
-import com.back.boundedContext.cash.out.WalletRepository;
-import com.back.boundedContext.post.app.useCase.PostWriteUseCase;
-import com.back.boundedContext.post.domain.Post;
-import com.back.boundedContext.post.domain.PostMember;
-import com.back.boundedContext.post.out.PostMemberRepository;
-import com.back.boundedContext.post.out.PostRepository;
-import com.back.global.rsData.RsData;
 import com.back.shared.cash.dto.CashMemberDto;
 import com.back.shared.member.dto.MemberDto;
 import lombok.RequiredArgsConstructor;
