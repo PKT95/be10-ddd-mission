@@ -1,6 +1,6 @@
 package com.back.boundedContext.post.app.facade;
 
-import com.back.boundedContext.post.app.usecase.PostWriteUseCase;
+import com.back.boundedContext.post.app.useCase.PostWriteUseCase;
 import com.back.boundedContext.post.domain.Post;
 import com.back.boundedContext.post.domain.PostMember;
 import com.back.boundedContext.post.out.PostMemberRepository;

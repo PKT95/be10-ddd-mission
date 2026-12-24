@@ -1,4 +1,4 @@
-package com.back.boundedContext.member.app.usecase;
+package com.back.boundedContext.member.app.useCase;
 
 import com.back.boundedContext.member.domain.Member;
 import com.back.boundedContext.member.out.MemberRepository;

@@ -1,6 +1,6 @@
 package com.back.boundedContext.member.app.facade;
 
-import com.back.boundedContext.member.app.usecase.MemberJoinUseCase;
+import com.back.boundedContext.member.app.useCase.MemberJoinUseCase;
 import com.back.boundedContext.member.domain.Member;
 import com.back.boundedContext.member.domain.MemberPolicy;
 import com.back.boundedContext.member.out.MemberRepository;
