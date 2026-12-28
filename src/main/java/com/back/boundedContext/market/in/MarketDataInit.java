@@ -40,11 +40,14 @@ public class MarketDataInit {
             self.makeBaseProducts();
             self.makeBaseCartItems();
             self.makeBaseOrders();
+            self.makeBasePaidOrders();
         };
     }
 
     @Transactional
-    public void makeBaseProducts() {        if (marketFacade.productsCount() > 0) return;
+    public void makeBaseProducts() {
+
+        if (marketFacade.productsCount() > 0) return;
 
         List<PostDto> posts = postApiClient.getItems();
 
@@ -180,5 +183,14 @@ public class MarketDataInit {
         cart1.addItem(product2);
         cart1.addItem(product3);
         cart1.addItem(product4);
+    }
+
+    @Transactional
+    public void makeBasePaidOrders() {
+        Order order1 = marketFacade.findOrderById(1).get();
+
+        if (order1.isPaid()) return;
+
+        marketFacade.requestPayment(order1, 0);
     }
 }
