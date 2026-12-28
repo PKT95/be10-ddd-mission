@@ -13,7 +13,6 @@ public class MarketCompleteOrderPaymentUseCase {
     public void handle(CashOrderPaymentSucceededEvent event) {
         Order order = orderRepository.findById(event.getOrder().getId()).get();
 
-        System.out.println("MarketCompleteOrderPaymentUseCase CashOrderPaymentSucceededEvent check!");
         order.completePayment();
     }
 }
